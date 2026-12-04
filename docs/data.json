@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:04:21",
+  "updated": "2026-12-04T05:58:25",
   "source": "https://www.transportstyrelsen.se/sv/om-oss/statistik-och-analys/statistik-inom-vagtrafik/infrastrukturavgift-statistik/skurubron/",
   "latest_month": "2026-10",
   "months": [
@@ -441,11 +441,11 @@
       "passages_total": 1657900,
       "foreign_share_pct": 0.9,
       "passages_chargeable": 1579000,
-      "fee_decisions_se": null,
-      "fee_amount_se": null,
-      "fee_decisions_foreign": null,
-      "fee_amount_foreign": null,
-      "fee_amount_total": null
+      "fee_decisions_se": 169000,
+      "fee_amount_se": 6286100,
+      "fee_decisions_foreign": 1240,
+      "fee_amount_foreign": 30100,
+      "fee_amount_total": 6316200
     }
   ]
 }
